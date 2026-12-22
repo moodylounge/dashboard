@@ -1,0 +1,2 @@
+async function e(e){try{return navigator.clipboard?.writeText?(await navigator.clipboard.writeText(e),!0):!1}catch{return!1}}var t=`source,visit_date,body,keywords,mood,homepage_candidate
+naver,2026-12-04,"보드게임이 많아서 시간 가는 줄 몰랐어요.",놀거리가 많아요|또 오고 싶어요,positive,false`;export{e as n,t};
