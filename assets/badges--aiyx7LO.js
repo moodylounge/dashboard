@@ -1,0 +1,1 @@
+import{_ as e}from"./common-BhT7aZb6.js";import{t}from"./react-Bss6qGM2.js";var n=t();function r({status:t,className:r}){return(0,n.jsx)(e,{kind:`payment`,value:t,className:r})}function i({status:t,className:r}){return(0,n.jsx)(e,{kind:`reservation`,value:t,className:r})}export{i as n,r as t};
